@@ -9,5 +9,5 @@
 
 const urls = [
 	'https://forms.gle/sw2C2EJxD4TaHYzw6',
-	'https://forms.gle/jXU2Ru9SMmMgrrNf7',
+	'https://forms.gle/jXU2Ru9SMmMgrrNf7'
 ];
