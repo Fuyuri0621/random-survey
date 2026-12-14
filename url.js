@@ -8,7 +8,6 @@
 
 
 const urls = [
-	'https://hhming.moe',
-	'https://github.com/hms5232',
-	'https://gitlab.com/hms5232',
+	'https://forms.gle/sw2C2EJxD4TaHYzw6',
+	'https://forms.gle/jXU2Ru9SMmMgrrNf7',
 ];
