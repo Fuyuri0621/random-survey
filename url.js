@@ -8,6 +8,6 @@
 
 
 const urls = [
-	'https://forms.gle/sw2C2EJxD4TaHYzw6',
-	'https://forms.gle/jXU2Ru9SMmMgrrNf7'
+	'https://forms.gle/dvJ78tURxvz7JKYD6',
+	'https://forms.gle/ZoryeLRXSWiLeo2d9'
 ];
